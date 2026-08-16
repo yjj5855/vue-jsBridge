@@ -1,6 +1,7 @@
 "use strict";
 var device = {};
 var ua = navigator.userAgent;
+var classNames = [];
 
 var android = ua.match(/(Android);?[\s\/]+([\d.]+)?/);
 var ipad = ua.match(/(iPad).*OS\s([\d_]+)/);
